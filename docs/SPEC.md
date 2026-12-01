@@ -155,4 +155,5 @@
 - 2026-12-01 네이버 뉴스: 공식 GitHub 가이드(naver/naver-openapi-guide)로 명세 확인. 프로그램 이름 검색 결과는 이름이 기사 제목·요약에 실제로 있는 것만 남긴다.
 - 2026-12-01 인박스: '이미 등록됨' 판단은 programs.yaml의 sources(URL 또는 "TourAPI contentid=…")로 한다. 뉴스 후보로 만든 새 회차 YAML은 날짜 자리를 '날짜확인필요'로 두어, 채우지 않으면 빌드가 실패하게 한다(날짜를 지어내지 않기 위해).
 - 2026-12-01 네이버 API 키는 나중에 추가한다. 그때까지 수집은 TourAPI만 돌고, 뉴스 수집은 키가 없어 자동으로 건너뛴다(코드·목업 테스트는 완료).
+- 2026-12-01 배포: https://github.com/HHmmt/bammasil-radar → https://hhmmt.github.io/bammasil-radar/ . TourAPI 키는 GitHub Secrets(TOURAPI_SERVICE_KEY)에 등록, Actions에서 실제 수집 확인(행사 61건 → 후보 4건).
 - 2026-12-01 ★ 저장: 화면은 localStorage, 서버 기능(구독 .ics)용 원본은 data/watchlist.yaml. 화면의 "★ 목록 내보내기"로 동기화.
