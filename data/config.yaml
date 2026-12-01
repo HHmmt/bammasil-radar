@@ -1,0 +1,5 @@
+# 배포 후 실제 값으로 바꾸세요.
+# site_url: calendar.ics 안의 링크에 쓰임. 예: https://<GitHub 아이디>.github.io/bammasil-radar
+# repo:     "★ 목록 내보내기"의 'GitHub에서 편집' 링크에 쓰임. 예: <GitHub 아이디>/bammasil-radar
+site_url: https://hhmmt.github.io/bammasil-radar
+repo: HHmmt/bammasil-radar

@@ -1,0 +1,8 @@
+{
+ "_comment": "목업 응답 — 실제 기사 아님. 밤밤 페스타 검색과 같은 기사(URL 표기만 다름)가 겹치는 경우.",
+ "lastBuildDate": "Tue, 01 Dec 2026 07:00:00 +0900",
+ "total": 1, "start": 1, "display": 1,
+ "items": [
+  {"title": "[목업] 공주 <b>별빛만찬</b> 2027 참가자 모집 &quot;선착순&quot;", "originallink": "https://example.com/news/2", "link": "https://n.news.naver.com/mnews/article/000/0000000002", "description": "공주문화관광재단은 <b>별빛만찬</b> 참가자를 모집한다.", "pubDate": "Sun, 29 Nov 2026 09:00:00 +0900"}
+ ]
+}

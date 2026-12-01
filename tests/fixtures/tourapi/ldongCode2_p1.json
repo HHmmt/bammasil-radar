@@ -1,0 +1,16 @@
+{
+ "_comment": "목업 응답 — ldongCode2 lDongListYn=Y 형식(활용가이드 응답 필드 기준). 테스트에 필요한 지역만 넣음.",
+ "response": {
+  "header": {"resultCode": "0000", "resultMsg": "OK"},
+  "body": {
+   "items": {"item": [
+    {"rnum": "1", "lDongRegn": "11", "lDongRegnNm": "서울특별시", "lDongSignguCd": "110", "lDongSignguNm": "종로구"},
+    {"rnum": "2", "lDongRegn": "44", "lDongRegnNm": "충청남도", "lDongSignguCd": "150", "lDongSignguNm": "공주시"},
+    {"rnum": "3", "lDongRegn": "44", "lDongRegnNm": "충청남도", "lDongSignguCd": "770", "lDongSignguNm": "서천군"},
+    {"rnum": "4", "lDongRegn": "48", "lDongRegnNm": "경상남도", "lDongSignguCd": "170", "lDongSignguNm": "진주시"},
+    {"rnum": "5", "lDongRegn": "48", "lDongRegnNm": "경상남도", "lDongSignguCd": "220", "lDongSignguNm": "통영시"}
+   ]},
+   "numOfRows": 1000, "pageNo": 1, "totalCount": 5
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "_comment": "목업 응답 — detailIntro2 contentTypeId=15.",
+ "response": {
+  "header": {"resultCode": "0000", "resultMsg": "OK"},
+  "body": {
+   "items": {"item": [{"contentid": "9000001", "contenttypeid": "15", "sponsor1": "공주시", "sponsor2": "공주문화관광재단", "eventplace": "금강신관공원 미르섬", "eventhomepage": "https://example.org/gongju", "usetimefestival": "1인 50,000원<br>사전예매", "playtime": "18:00", "agelimit": "", "bookingplace": "예시 예매처"}]},
+   "numOfRows": 10, "pageNo": 1, "totalCount": 1
+  }
+ }
+}

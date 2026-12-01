@@ -1,0 +1,2 @@
+# 줄바꿈은 저장소 안에서 LF로 통일 (GitHub 웹 편집·Actions(Linux)와 맞춤)
+* text=auto eol=lf

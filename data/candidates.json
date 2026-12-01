@@ -1,0 +1,140 @@
+{
+ "updated_at": "2026-12-01T16:30:09+09:00",
+ "items": [
+  {
+   "id": "tourapi:4088149",
+   "source": "tourapi",
+   "title": "발코니 뮤직쇼 앤 스트릿 페스타",
+   "url": null,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "region": "부산광역시 중구",
+   "address": "부산광역시 중구 광복로 72-1 (광복동2가) 광복로 일원",
+   "place": "부산광역시 중구 광복로 일원",
+   "tel": "051-780-4151",
+   "sponsors": [
+    "부산광역시",
+    "부산관광공사"
+   ],
+   "price_text": "무료 (일부 체험 프로그램 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.0985979131,
+   "lng": 129.0327114585,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 부산관광공사"
+   ],
+   "related": [
+    {
+     "id": "busan-byeolbada-night-festa",
+     "name": "별바다부산 나이트 페스타",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시도"
+    }
+   ],
+   "modified": "20261119164041",
+   "fp": "e51bd0e8e3dd",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3432658",
+   "source": "tourapi",
+   "title": "함평 겨울빛축제",
+   "url": null,
+   "start": "2026-12-18",
+   "end": "2026-12-31",
+   "region": "전남광주통합특별시 함평군",
+   "address": "전남광주통합특별시 함평군 함평읍 곤재로 27 함평엑스포공원 및 읍 시가지 일원",
+   "place": "함평엑스포공원 및 읍 시가지 일원",
+   "tel": "061-320-2247",
+   "sponsors": [
+    "함평군",
+    "함평축제관광재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.0561887483,
+   "lng": 126.5199494216,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제",
+    "주관: 관광재단"
+   ],
+   "related": [],
+   "modified": "20261116163511",
+   "fp": "67ebe677b8ca",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2048902",
+   "source": "tourapi",
+   "title": "해운대 빛축제",
+   "url": null,
+   "start": "2026-11-28",
+   "end": "2027-01-10",
+   "region": "부산광역시 해운대구",
+   "address": "부산광역시 해운대구 중동 1411-14 구남로, 해운대해수욕장 일원",
+   "place": "구남로, 해운대해수욕장 일원",
+   "tel": "051-749-4062",
+   "sponsors": [
+    "해운대구"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.1592056511,
+   "lng": 129.1615365475,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제"
+   ],
+   "related": [],
+   "modified": "20261113092055",
+   "fp": "33ea65123668",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2433596",
+   "source": "tourapi",
+   "title": "왕가의 산책",
+   "url": null,
+   "start": "2026-01-05",
+   "end": "2026-12-31",
+   "region": "인천광역시 영종구",
+   "address": "인천광역시 영종구 공항로 272 (운서동) (세종로)",
+   "place": "인천국제공항",
+   "tel": "032-743-0468",
+   "sponsors": [
+    "국가유산청",
+    "국가유산진흥원"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.458350712273,
+   "lng": 126.427699293474,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 국가유산청"
+   ],
+   "related": [],
+   "modified": "20260630184428",
+   "fp": "675e1282ba30",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  }
+ ]
+}

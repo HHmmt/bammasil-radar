@@ -1,0 +1,20 @@
+# 비밀 값 — 절대 커밋 금지
+.env
+.env.*
+!.env.example
+
+# 빌드 결과물 (Actions에서 매번 새로 만듦)
+site/data/
+site/calendar.ics
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / 편집기
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/

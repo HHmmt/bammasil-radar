@@ -1,0 +1,9 @@
+{
+ "_comment": "목업 응답 — 실제 기사 아님. 프로그램 이름 검색에서 이름이 없는 기사는 버려지는지 확인.",
+ "lastBuildDate": "Tue, 01 Dec 2026 07:00:00 +0900",
+ "total": 2, "start": 1, "display": 2,
+ "items": [
+  {"title": "[목업] 서천 &#39;<b>한산한 밤</b>&#39; 4회차 참가자 모집", "originallink": "https://example.com/news/3", "link": "https://example.com/news/3", "description": "서천문화관광재단이 1박 2일 체류형 프로그램 참가자를 모집한다.", "pubDate": "Sat, 28 Nov 2026 14:00:00 +0900"},
+  {"title": "[목업] 조용하고 <b>한산한</b> 해변", "originallink": "https://example.com/news/4", "link": "https://example.com/news/4", "description": "인파 없는 겨울 <b>밤</b> 바다", "pubDate": "Sat, 28 Nov 2026 08:00:00 +0900"}
+ ]
+}

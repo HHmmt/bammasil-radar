@@ -1,0 +1,10 @@
+{
+ "_comment": "목업 응답 — detailIntro2 contentTypeId=15. 제목엔 키워드가 없지만 주관이 문화관광재단인 경우.",
+ "response": {
+  "header": {"resultCode": "0000", "resultMsg": "OK"},
+  "body": {
+   "items": {"item": {"contentid": "9000005", "contenttypeid": "15", "sponsor1": "통영시", "sponsor2": "통영문화관광재단", "eventplace": "강구안 일원", "eventhomepage": "<a href=\"https://example.org/tongyeong\" target=\"_blank\">https://example.org/tongyeong</a>", "usetimefestival": "무료", "playtime": "18:00~22:00", "agelimit": "", "bookingplace": ""}},
+   "numOfRows": 10, "pageNo": 1, "totalCount": 1
+  }
+ }
+}

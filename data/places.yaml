@@ -1,0 +1,26 @@
+# 거리 계산용 좌표. 출처: OpenStreetMap Nominatim (2026-12-01 조회, ODbL)
+# programs.yaml 의 region 에 lat/lng 가 없으면 아래 "시도 시군구" 또는 "시도" 키로 찾는다.
+
+origin:
+  name: 공주시청
+  lat: 36.4467875
+  lng: 127.1191109
+  source: https://www.openstreetmap.org/way/557191077
+
+sigungu:
+  충남 공주시:   {label: 공주시청, lat: 36.4467875, lng: 127.1191109, source: https://www.openstreetmap.org/way/557191077}
+  충남 서천군:   {label: 서천군청, lat: 36.07814, lng: 126.7027629, source: https://www.openstreetmap.org/way/1185704811}
+  부산:          {label: 부산광역시청, lat: 35.1799421, lng: 129.0752054, source: https://www.openstreetmap.org/way/468977727}
+  부산 해운대구: {label: 영화의전당, lat: 35.1712188, lng: 129.1266587, source: https://www.openstreetmap.org/node/5478364332}
+  부산 중구:     {label: 부산 중구청, lat: 35.1062423, lng: 129.0323659, source: https://www.openstreetmap.org/way/780093689}
+  경남 통영시:   {label: 통영시청, lat: 34.853924, lng: 128.434288, source: https://www.openstreetmap.org/node/8447672898}
+  강원 강릉시:   {label: 강릉시청, lat: 37.7517986, lng: 128.8758622, source: https://www.openstreetmap.org/way/356865465}
+  전북 전주시:   {label: 전주시청, lat: 35.8241111, lng: 127.1481845, source: https://www.openstreetmap.org/relation/13178301}
+  대전:          {label: 대전 중구청, lat: 36.3255774, lng: 127.4214913, source: https://www.openstreetmap.org/relation/15405631}
+  대전 중구:     {label: 대전 중구청, lat: 36.3255774, lng: 127.4214913, source: https://www.openstreetmap.org/relation/15405631}
+  인천:          {label: 인천 제물포구청(옛 중구청), lat: 37.4738279, lng: 126.6219016, source: https://www.openstreetmap.org/node/1969457982}
+  인천 제물포구: {label: 인천 제물포구청(옛 중구청), lat: 37.4738279, lng: 126.6219016, source: https://www.openstreetmap.org/node/1969457982}
+  전남 여수시:   {label: 여수시청, lat: 34.7622079, lng: 127.6630984, source: https://www.openstreetmap.org/node/6770892996}
+  경남 진주시:   {label: 진주시청, lat: 35.1802165, lng: 128.1077384, source: https://www.openstreetmap.org/way/452718125}
+  경북 성주군:   {label: 성주군청, lat: 35.919224, lng: 128.2830723, source: https://www.openstreetmap.org/way/1014049183}
+  서울 종로구:   {label: 경복궁, lat: 37.579754, lng: 126.9766818, source: https://www.openstreetmap.org/relation/5501517}

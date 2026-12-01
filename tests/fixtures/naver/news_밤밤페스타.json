@@ -1,0 +1,10 @@
+{
+ "_comment": "목업 응답 — 실제 기사 아님. 형식은 naver-openapi-guide news.md 응답 필드를 따름.",
+ "lastBuildDate": "Tue, 01 Dec 2026 07:00:00 +0900",
+ "total": 3, "start": 1, "display": 3,
+ "items": [
+  {"title": "[목업] <b>밤밤 페스타</b> 시즌3 개최 도시 발표", "originallink": "https://example.com/news/1", "link": "https://n.news.naver.com/mnews/article/000/0000000001", "description": "문화체육관광부와 한국관광공사가 <b>밤밤 페스타</b> 시즌3 일정을 공개했다.", "pubDate": "Mon, 30 Nov 2026 10:00:00 +0900"},
+  {"title": "[목업] 공주 <b>별빛만찬</b> 2027 참가자 모집 &quot;선착순&quot;", "originallink": "https://www.example.com/news/2/", "link": "https://n.news.naver.com/mnews/article/000/0000000002", "description": "공주문화관광재단은 별빛만찬 참가자를 모집한다.", "pubDate": "Sun, 29 Nov 2026 09:00:00 +0900"},
+  {"title": "[목업] 지난주 기사 — 7일보다 오래됨", "originallink": "https://example.com/news/old", "link": "https://example.com/news/old", "description": "오래된 기사", "pubDate": "Fri, 20 Nov 2026 09:00:00 +0900"}
+ ]
+}

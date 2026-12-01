@@ -1,0 +1,18 @@
+{
+ "_comment": "목업 응답 — 실제 데이터 아님. 형식은 conlab.visitkorea.or.kr 활용가이드의 searchFestival2 응답 예제를 따름.",
+ "response": {
+  "header": {"resultCode": "0000", "resultMsg": "OK"},
+  "body": {
+   "items": {"item": [
+    {"contentid": "9000001", "contenttypeid": "15", "title": "[목업] 2027 공주 별빛만찬", "addr1": "충청남도 공주시 금벽로 368", "addr2": "금강신관공원 미르섬", "tel": "041-000-0000", "eventstartdate": "20270619", "eventenddate": "20270619", "modifiedtime": "20261130120000", "mapx": "127.12", "mapy": "36.46", "lDongRegnCd": "44", "lDongSignguCd": "150", "lclsSystm1": "EV"},
+    {"contentid": "9000002", "contenttypeid": "15", "title": "[목업] 서천 한산한 밤 4회차", "addr1": "충청남도 서천군 한산면", "addr2": "", "tel": "", "eventstartdate": "20270410", "eventenddate": "20270411", "modifiedtime": "20261129090000", "mapx": "126.80", "mapy": "36.08", "lDongRegnCd": "44", "lDongSignguCd": "770", "lclsSystm1": "EV"},
+    {"contentid": "9000003", "contenttypeid": "15", "title": "[목업] 진주 논개시장 야시장 페스타", "addr1": "경상남도 진주시", "addr2": "", "tel": "", "eventstartdate": "20270403", "eventenddate": "20271030", "modifiedtime": "20261128090000", "mapx": "128.08", "mapy": "35.19", "lDongRegnCd": "48", "lDongSignguCd": "170", "lclsSystm1": "EV"},
+    {"contentid": "9000004", "contenttypeid": "15", "title": "[목업] 서울 봄꽃 축제", "addr1": "서울특별시 종로구", "addr2": "", "tel": "", "eventstartdate": "20270401", "eventenddate": "20270410", "modifiedtime": "20261127090000", "mapx": "126.98", "mapy": "37.57", "lDongRegnCd": "11", "lDongSignguCd": "110", "lclsSystm1": "EV"},
+    {"contentid": "9000005", "contenttypeid": "15", "title": "[목업] 통영 어시장 축제", "addr1": "경상남도 통영시 중앙동", "addr2": "", "tel": "", "eventstartdate": "20270501", "eventenddate": "20270503", "modifiedtime": "20261126090000", "mapx": "128.42", "mapy": "34.84", "lDongRegnCd": "48", "lDongSignguCd": "220", "lclsSystm1": "EV"},
+    {"contentid": "9000006", "contenttypeid": "15", "title": "[목업] 한산읍성 국가유산 야행", "addr1": "충청남도 서천군 한산면", "addr2": "", "tel": "", "eventstartdate": "20270910", "eventenddate": "20270911", "modifiedtime": "20261125090000", "mapx": "126.81", "mapy": "36.08", "lDongRegnCd": "44", "lDongSignguCd": "770", "lclsSystm1": "EV"},
+    {"contentid": "9000007", "contenttypeid": "15", "title": "[목업] 공주 가을 음악회", "addr1": "충청남도 공주시", "addr2": "", "tel": "", "eventstartdate": "20271002", "eventenddate": "20271002", "modifiedtime": "20261124090000", "mapx": "127.12", "mapy": "36.46", "lDongRegnCd": "44", "lDongSignguCd": "150", "lclsSystm1": "EV"}
+   ]},
+   "numOfRows": 100, "pageNo": 1, "totalCount": 7
+  }
+ }
+}
