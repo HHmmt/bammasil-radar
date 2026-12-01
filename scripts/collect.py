@@ -25,6 +25,7 @@ from sources import naver_news, tourapi  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 KST = dt.timezone(dt.timedelta(hours=9))
 KEEP_DAYS = 14        # 인박스 후보 보관 기간
+KEEP_DAYS_HISTORY = 120   # '과거 기록' 후보는 천천히 검토하도록 더 오래 둔다
 SEEN_DAYS = 400       # 한 번 본 후보를 다시 올리지 않는 기간
 
 
@@ -51,7 +52,10 @@ def write_json(path: Path, obj):
 
 # ---------------------------------------------------------------- TourAPI
 
-def collect_tourapi(fetch, programs: list[dict], kw: dict, today: dt.date, intro_cache: dict) -> tuple[list[dict], dict]:
+def collect_tourapi(fetch, programs: list[dict], kw: dict, today: dt.date, intro_cache: dict, *,
+                    start: dt.date | None = None, end: dt.date | None = None,
+                    archive: dict | None = None, max_detail_override: int | None = None) -> tuple[list[dict], dict]:
+    """기본은 오늘~12개월 행사. start/end 를 주면 그 기간(과거 기록 가져오기)."""
     cfg = kw.get("tourapi") or {}
     title_kw = list(cfg.get("title_keywords") or [])
     names = [n for p in programs for n in [p["name"], *(p.get("aliases") or [])]]
@@ -63,19 +67,38 @@ def collect_tourapi(fetch, programs: list[dict], kw: dict, today: dt.date, intro
     max_detail = int(cfg.get("max_detail_calls") or 80)
     priority_kw = list(kw.get("priority_keywords") or [])
 
-    start = today.strftime("%Y%m%d")
-    end = (today + dt.timedelta(days=365)).strftime("%Y%m%d")
+    if max_detail_override is not None:
+        max_detail = max_detail_override
+    start = (start or today).strftime("%Y%m%d")
+    end = (end or today + dt.timedelta(days=365)).strftime("%Y%m%d")
     events = tourapi.list_festivals(fetch, start, end)
     regions = tourapi.ldong_names(fetch)
-    stats = {"events": len(events), "detail_calls": 0, "detail_cached": 0, "candidates": 0}
+    stats = {"events": len(events), "detail_calls": 0, "detail_cached": 0, "candidates": 0, "archived_new": 0}
 
     out = []
+    t = today.isoformat()
     for ev in events:
         cid = str(ev.get("contentid") or "")
         if not cid:
             continue
         title = ev.get("title") or ""
         sido, sgg = regions.get((str(ev.get("lDongRegnCd") or ""), str(ev.get("lDongSignguCd") or "")), ("", ""))
+        if archive is not None:
+            # TourAPI는 지난 행사를 지우므로 모든 행사를 저장소에 남겨 해마다 이력이 쌓이게 한다
+            rec = archive.get(cid)
+            archive[cid] = {
+                "title": title,
+                "start": tourapi.ymd(ev.get("eventstartdate")),
+                "end": tourapi.ymd(ev.get("eventenddate")),
+                "region": " ".join(x for x in (sido, sgg) if x) or None,
+                "addr": ev.get("addr1") or None,
+                "lcls": ev.get("lclsSystm3") or None,
+                "modified": ev.get("modifiedtime"),
+                "first_seen": rec["first_seen"] if rec else t,
+                "last_seen": t,
+            }
+            if rec is None:
+                stats["archived_new"] += 1
         hits = keyword_hits(title, title_kw + names)
         heritage = bool(keyword_hits(title, heritage_kw))
         in_watch = sgg in watch or any(sido.startswith(w) for w in watch)
@@ -99,12 +122,18 @@ def collect_tourapi(fetch, programs: list[dict], kw: dict, today: dt.date, intro
             continue
 
         related = match_programs(title, programs, sponsors=sponsors, sido=sido or None, sigungu=sgg or None)
+        ev_end = tourapi.ymd(ev.get("eventenddate"))
+        # 지난 행사(과거 기록)는 제목이 맞거나 기존 프로그램과 관련이 확인된 것만 남긴다
+        if ev_end and ev_end < t and not (hits or heritage or related):
+            continue
         matched = [f"제목: {h}" for h in hits] + [f"주관: {h}" for h in org_hits]
         if heritage and not hits:
             matched.append("국가유산 야행")
         out.append({
             "id": f"tourapi:{cid}",
             "source": "tourapi",
+            # 이미 끝난 행사는 '과거 기록'(예상 시기의 근거), 아니면 '새 소식'
+            "kind": "history" if ev_end and ev_end < t else "new",
             "title": title,
             "url": tourapi.first_href(intro.get("eventhomepage")),
             "start": tourapi.ymd(ev.get("eventstartdate")),
@@ -212,7 +241,8 @@ def merge(existing: dict, new_items: list[dict], seen: dict, today: dt.date) -> 
         seen[it["id"]] = {"fp": fp, "date": t}
 
     cutoff = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    kept = [c for c in items.values() if c["first_seen"] >= cutoff]
+    cutoff_h = (today - dt.timedelta(days=KEEP_DAYS_HISTORY)).isoformat()
+    kept = [c for c in items.values() if c["first_seen"] >= (cutoff_h if c.get("kind") == "history" else cutoff)]
     pruned = len(items) - len(kept)
     kept.sort(key=lambda c: (not c.get("priority"), -(c["related"][0]["score"] if c.get("related") else 0),
                              c["first_seen"]), reverse=False)
@@ -230,6 +260,9 @@ def main(argv=None):
     ap.add_argument("--data-dir", default=str(ROOT / "data"), help="candidates.json 등을 읽고 쓸 폴더")
     ap.add_argument("--mock", help="목업 응답 폴더 (tourapi/, naver/ 하위 폴더). 키 없이 테스트")
     ap.add_argument("--dry-run", action="store_true", help="파일을 쓰지 않음")
+    ap.add_argument("--backfill", type=int, metavar="YEAR",
+                    help="TourAPI에 남아 있는 YEAR년 행사 전체를 보관하고, 키워드에 맞는 것을 '과거 기록' 후보로 올림")
+    ap.add_argument("--max-detail", type=int, help="주최·주관 상세 조회 최대 횟수 (backfill 기본 200)")
     args = ap.parse_args(argv)
 
     load_env(ROOT / ".env")
@@ -239,6 +272,9 @@ def main(argv=None):
     kw = yaml.safe_load((ROOT / "data" / "keywords.yaml").read_text(encoding="utf-8")) or {}
     cache_path = data / "cache" / "tourapi_intro.json"
     intro_cache = read_json(cache_path, {})
+    archive_path = data / "archive" / "tourapi_events.json"
+    archive = read_json(archive_path, {})
+    existing = read_json(data / "candidates.json", {"items": []})
 
     new_items, report = [], {}
     if args.mock:
@@ -248,15 +284,31 @@ def main(argv=None):
     else:
         fetch = None
         report["tourapi"] = "건너뜀: TOURAPI_SERVICE_KEY 없음"
-    if fetch:
+
+    if args.backfill:
+        if not fetch:
+            print("TOURAPI_SERVICE_KEY 가 없어 backfill 을 할 수 없습니다.", file=sys.stderr)
+            return 1
+        y = args.backfill
+        items, st = collect_tourapi(fetch, programs, kw, today, intro_cache,
+                                    start=dt.date(y, 1, 1), end=dt.date(y, 12, 31), archive=archive,
+                                    max_detail_override=args.max_detail or 200)
+        new_items += items
+        # 매일 수집 요약은 그대로 두고 backfill 결과만 덧붙인다
+        report = {**(existing.get("report") or {}), f"tourapi_backfill_{y}": st}
+        search = None
+    elif fetch:
         try:
-            items, st = collect_tourapi(fetch, programs, kw, today, intro_cache)
+            items, st = collect_tourapi(fetch, programs, kw, today, intro_cache, archive=archive,
+                                        max_detail_override=args.max_detail)
             new_items += items
             report["tourapi"] = st
         except tourapi.TourApiError as e:
             report["tourapi"] = f"실패: {e}"
 
-    if args.mock:
+    if args.backfill:
+        pass
+    elif args.mock:
         search = naver_news.mock_searcher(Path(args.mock) / "naver", norm)
     elif os.environ.get("NAVER_CLIENT_ID") and os.environ.get("NAVER_CLIENT_SECRET"):
         search = naver_news.http_searcher(os.environ["NAVER_CLIENT_ID"], os.environ["NAVER_CLIENT_SECRET"])
@@ -272,7 +324,6 @@ def main(argv=None):
         except naver_news.NaverError as e:
             report["naver_news"] = f"실패: {e}"
 
-    existing = read_json(data / "candidates.json", {"items": []})
     seen = read_json(data / "seen.json", {})
     merged, seen, mstats = merge(existing, new_items, seen, today)
     report["merge"] = mstats
@@ -281,8 +332,9 @@ def main(argv=None):
     if not args.dry_run:
         write_json(data / "candidates.json", merged)
         write_json(data / "seen.json", seen)
-        # 캐시는 최근 것만 (400개)
-        write_json(cache_path, dict(list(intro_cache.items())[-400:]))
+        # 캐시는 최근 것만 (600개)
+        write_json(cache_path, dict(list(intro_cache.items())[-600:]))
+        write_json(archive_path, dict(sorted(archive.items())))
     print(json.dumps(report, ensure_ascii=False, indent=1))
     failed = [k for k, v in report.items() if isinstance(v, str) and v.startswith("실패")]
     return 1 if failed and not new_items else 0

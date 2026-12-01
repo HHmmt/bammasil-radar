@@ -7,6 +7,7 @@ import re
 GENERIC = {
     "축제", "페스타", "페스티벌", "야행", "국가유산", "문화유산", "대한민국", "나이트", "야간", "프로그램",
     "투어", "시즌", "운영", "상설", "개장", "여행", "관광", "지역사랑", "휴가지원", "야간개장",
+    "기행", "밤의", "한밤의", "페스타", "마켓", "콘서트",
 }
 
 
@@ -36,12 +37,22 @@ def program_terms(p: dict) -> tuple[list[str], list[str]]:
     return full, sorted(t for t in tokens if len(t) >= 2)
 
 
+# 여러 행사를 두루 주최해 매칭 근거가 못 되는 기관 (시·군·구청은 아래 규칙으로 제외)
+GENERIC_ORGS = {"문화체육관광부", "한국관광공사", "국가유산청", "국가유산진흥원", "궁능유적본부", "문화재청"}
+
+
 def organizer_core(org: str | None) -> list[str]:
-    """'공주문화관광재단 (공주온밤)' → ['공주문화관광재단', '공주온밤']"""
+    """'공주문화관광재단 (공주온밤)' → ['공주문화관광재단', '공주온밤']. 흔한 기관·지자체 이름은 뺀다."""
     if not org:
         return []
     parts = re.split(r"[()·,/]|주관|주최|\s", org)
-    return [norm(x) for x in parts if len(norm(x)) >= 4]
+    out = []
+    for x in parts:
+        n = norm(x)
+        if len(n) < 4 or n in GENERIC_ORGS or re.search(r"(시|군|구|도)$", n):
+            continue
+        out.append(n)
+    return out
 
 
 SIDO_SHORT = {

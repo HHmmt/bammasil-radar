@@ -13,6 +13,7 @@ data/config.yaml      사이트 주소·저장소 이름
 data/keywords.yaml    자동 수집 키워드·관심 지역
 data/candidates.json  자동 수집 후보 (봇이 매일 커밋, 14일 보관)
 data/seen.json        이미 본 후보 기록 (같은 후보가 다시 올라오지 않게)
+data/archive/         TourAPI 행사 전체 보관 (TourAPI는 지난 행사를 지우므로 여기에 이력을 쌓음)
 scripts/build.py      검증 + 예상 시기·거리 계산 + JSON/ICS 생성
 scripts/collect.py    자동 수집 (TourAPI 행사 + 네이버 뉴스)
 site/                 화면 (HTML + 바닐라 JS, 빌드 도구 없음)
@@ -150,6 +151,12 @@ GitHub 예약 실행은 몇 분~수십 분 늦을 수 있고, 공개 저장소�
   - 제목에 `keywords.yaml`의 키워드나 프로그램 이름·별칭이 들어간 것,
   - 또는 관심 지역(`watch_regions`) 행사 중 주최·주관(`detailIntro2`)에 문화관광재단 등이 있는 것만 후보로 넣습니다.
   - 지역은 법정동 코드(`ldongCode2`)로 이름을 붙입니다. 주최·주관 조회는 하루 `max_detail_calls`(기본 80)번까지만 하고, 결과는 `data/cache/`에 저장해 다음 날 다시 묻지 않습니다.
+- **행사 전체 보관**: TourAPI는 지난 행사를 지웁니다(2025년 행사는 16건만 남아 있었음). 그래서 매일 받은 행사를 키워드와 상관없이 모두 `data/archive/tourapi_events.json`에 남깁니다. 해마다 이력이 쌓여 예상 시기의 근거가 됩니다.
+- **과거 개최 기록 가져오기**: 아직 TourAPI에 남아 있는 한 해 행사를 통째로 보관하고, 키워드나 기존 프로그램과 맞는 것을 인박스의 '📜 과거 개최 기록'으로 올립니다(120일 보관). 2026년은 이미 실행했습니다. 내년 말에 2027년도 한 번 실행해 두면 좋습니다.
+  ```powershell
+  .\.venv\Scripts\python.exe scripts\collect.py --backfill 2027
+  ```
+  과거 기록을 ② 새 프로그램으로 등록하면 그 해 날짜가 실적이 되어 다음 해 예상 시기가 바로 계산됩니다.
 - **네이버 뉴스 검색**: `keywords.yaml`의 `naver.queries`와 모든 프로그램 이름으로 최근 7일 기사를 날짜순으로 가져옵니다. 같은 기사(URL)는 하나로 합치고 걸린 검색어를 모두 기록합니다. 프로그램 이름으로 찾은 기사는 그 이름이 제목·요약에 실제로 있는 것만 남깁니다.
 - 인스타그램 등 SNS는 수집하지 않습니다(링크만 programs.yaml에 저장).
 - 후보마다 어떤 키워드에 걸렸는지(`matched`), 어느 프로그램과 관련 있어 보이는지(`related`: 이름·주관기관·지역 점수)를 기록합니다.

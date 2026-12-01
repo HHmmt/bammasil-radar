@@ -27,7 +27,8 @@ tourapi:
   organizer_keywords:
     - 문화관광재단
     - 관광재단
-    - 관광공사          # 한국관광공사, 부산관광공사 등 지역 관광공사
+    # 부산관광공사 같은 개별 기관은 programs.yaml 의 organizer 에서 자동으로 들어온다.
+    # 문체부·한국관광공사·국가유산청·시군구청처럼 흔한 기관은 매칭에 쓰지 않는다(scripts/match.py GENERIC_ORGS).
   # 국가유산 야행 표시용 (후보로는 넣되 기본 숨김)
   heritage_keywords:
     - 국가유산 야행

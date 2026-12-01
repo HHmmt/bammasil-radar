@@ -1,9 +1,871 @@
 {
- "updated_at": "2026-12-01T17:06:27+09:00",
+ "updated_at": "2026-12-01T17:31:11+09:00",
  "items": [
+  {
+   "id": "tourapi:4127747",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "장항 1931 밤의 기행",
+   "url": null,
+   "start": "2026-10-10",
+   "end": "2026-10-31",
+   "region": "충청남도 서천군",
+   "address": "충청남도 서천군 장항읍 장항로161번길 27 장항도시탐험역",
+   "place": "장항도시탐험역",
+   "tel": "041-957-9041",
+   "sponsors": [
+    "서천군",
+    "서천문화관광재단"
+   ],
+   "price_text": "입장료 무료(일부 체험 프로그램 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.0129202944,
+   "lng": 126.6953370941,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 장항 1931 밤의 기행",
+    "주관: 서천문화관광재단"
+   ],
+   "related": [
+    {
+     "id": "janghang-1931-night",
+     "name": "장항 1931 밤의 기행",
+     "score": 1.0,
+     "reason": "이름 일치 · 주관기관 일치 · 같은 시군구"
+    },
+    {
+     "id": "seocheon-hansan-night",
+     "name": "한산한 밤",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    },
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20261016102038",
+   "fp": "4ba3f16c484a",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:506926",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "진주남강유등축제",
+   "url": null,
+   "start": "2026-10-03",
+   "end": "2026-10-18",
+   "region": "경상남도 진주시",
+   "address": "경상남도 진주시 남강로 626 (본성동)",
+   "place": "진주성 및 진주 남강 일원",
+   "tel": "055-761-9111",
+   "sponsors": [
+    "진주시·(재)진주문화예술재단",
+    "진주남강유등축제 제전위원회"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.1904937892,
+   "lng": 128.0800831631,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 진주남강유등축제",
+    "주관: 진주문화예술재단"
+   ],
+   "related": [
+    {
+     "id": "jinju-yudeung-festival",
+     "name": "진주남강유등축제",
+     "score": 1.0,
+     "reason": "이름 일치 · 주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20261015094712",
+   "fp": "c92f1275e385",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2648460",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "경복궁 별빛야행",
+   "url": null,
+   "start": "2026-09-02",
+   "end": "2026-10-24",
+   "region": "서울특별시 종로구",
+   "address": "서울특별시 종로구 사직로 161 (세종로) 경복궁",
+   "place": "경복궁",
+   "tel": "1522-2295",
+   "sponsors": [
+    "국가유산청 궁능유적본부",
+    "국가유산진흥원"
+   ],
+   "price_text": "유료 (1인 60,000원)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.5760307,
+   "lng": 126.9767218661,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "제목: 경복궁 별빛야행"
+   ],
+   "related": [
+    {
+     "id": "gyeongbokgung-starlight",
+     "name": "경복궁 별빛야행",
+     "score": 1.0,
+     "reason": "이름 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20260819091218",
+   "fp": "f0d505e3800b",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4099532",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 별바다부산 「나이트 캠크닉」",
+   "url": null,
+   "start": "2026-09-04",
+   "end": "2026-09-19",
+   "region": "부산광역시 사하구",
+   "address": "부산광역시 사하구 다대동 1674",
+   "place": "다대포 해수욕장(해변공원)",
+   "tel": "051-626-8816",
+   "sponsors": [
+    "사하구, 부산관광공사",
+    "부산관광공사"
+   ],
+   "price_text": "[라이브공연]- 성인 13,000원- 아동 5,000원※ 일부 무료 객석 및 자세한 행사 요금은 문의 요망",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 35.0460822222,
+   "lng": 128.9666308248,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 나이트",
+    "주관: 부산관광공사"
+   ],
+   "related": [
+    {
+     "id": "busan-byeolbada-night-festa",
+     "name": "별바다부산 나이트 페스타",
+     "score": 1.0,
+     "reason": "이름 일부 일치(별바다부산) · 주관기관 일치 · 같은 시도"
+    }
+   ],
+   "modified": "20260818152505",
+   "fp": "bb91b4329461",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3496655",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 인천개항장 페스타 - 1901 라이브로드",
+   "url": null,
+   "start": "2026-03-28",
+   "end": "2026-03-29",
+   "region": "인천광역시 제물포구",
+   "address": "인천광역시 제물포구 월미로 33 (북성동1가)",
+   "place": "상상플랫폼",
+   "tel": "1544-7056",
+   "sponsors": [
+    "인천광역시",
+    "인천관광공사"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 37.4760834130674,
+   "lng": 126.6146527143398,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 인천관광공사"
+   ],
+   "related": [
+    {
+     "id": "incheon-gaehangjang-yahaeng",
+     "name": "인천개항장 국가유산 야행",
+     "score": 1.0,
+     "reason": "이름 일부 일치(인천개항장) · 주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20260630184428",
+   "fp": "47cd8e766bcf",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2486085",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "피란수도부산 국가유산야행",
+   "url": null,
+   "start": "2026-07-24",
+   "end": "2026-07-25",
+   "region": "부산광역시 중구",
+   "address": "부산광역시 중구 용미길9번길 6-45 (남포동1가) 영도다리(유라리광장)",
+   "place": "영도다리(유라리광장) 등 피란수도 부산유산 일원",
+   "tel": null,
+   "sponsors": [
+    "국가유산청, 부산광역시",
+    "부산광역시"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.0964520414,
+   "lng": 129.0358787709,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20261124091704",
+   "fp": "b3dcd80c6744",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4126870",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "정선 국가유산야행",
+   "url": null,
+   "start": "2026-10-16",
+   "end": "2026-10-18",
+   "region": "강원특별자치도 정선군",
+   "address": "강원특별자치도 정선군 정선읍 봉양3길 22-8 정선 군 정선읍 일원",
+   "place": "정선 군 정선읍 일원",
+   "tel": "033-563-3254",
+   "sponsors": [
+    "국가유산청, 강원특별자치도, 정선군",
+    "사단법인 정선군관광협의회"
+   ],
+   "price_text": "무료 (일부 체험·미식·숙박 프로그램 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.3797648464,
+   "lng": 128.6609285137,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20261015135029",
+   "fp": "a627bb0b3bc2",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3006019",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "함안 국가유산야행",
+   "url": null,
+   "start": "2026-10-09",
+   "end": "2026-10-11",
+   "region": "경상남도 함안군",
+   "address": "경상남도 함안군 가야읍 함안대로 277",
+   "place": "함안 무진정 일대",
+   "tel": "055-586-0979",
+   "sponsors": [
+    "사단법인경상남도무형유산함안화천농악보존회"
+   ],
+   "price_text": "무료 (일부유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.2559341156,
+   "lng": 128.4233921098,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20261008181316",
+   "fp": "ecf6a663e604",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2614760",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "경주 국가유산야행",
+   "url": null,
+   "start": "2026-09-18",
+   "end": "2026-09-20",
+   "region": "경상북도 경주시",
+   "address": "경상북도 경주시 인왕동 839-1",
+   "place": "경주 월정교 일원, 교촌한옥마을 일원, 첨성대 일원, 경주읍성",
+   "tel": "054-743-7182",
+   "sponsors": [
+    "국가유산청, 경상북도, 경주시",
+    "경주문화원"
+   ],
+   "price_text": "무료 (부분 프로그램 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.8346809,
+   "lng": 129.2188486,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20261006122645",
+   "fp": "ea712802bfe4",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2736064",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "김제 국가유산야행",
+   "url": null,
+   "start": "2026-09-18",
+   "end": "2026-09-20",
+   "region": "전북특별자치도 김제시",
+   "address": "전북특별자치도 김제시 동헌4길 46-1 (교동) 사적 김제 관아와 향교",
+   "place": "사적 김제 관아와 향교",
+   "tel": "063-540-3517",
+   "sponsors": [
+    "김제시",
+    "전주MBC프로덕션"
+   ],
+   "price_text": "입장료 무료 (먹거리 부스 및 플리마켓, 일부 체험프로그램 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.8007081554,
+   "lng": 126.8821263798,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260918140644",
+   "fp": "39f8a32b72a8",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4109893",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "담양 국가유산야행",
+   "url": null,
+   "start": "2026-10-09",
+   "end": "2026-10-10",
+   "region": "전남광주통합특별시 담양군",
+   "address": "전남광주통합특별시 담양군 담양읍 객사7길 37",
+   "place": "관방제림",
+   "tel": "061-381-7426",
+   "sponsors": [
+    "국가유산청, 전남광주특별시, 담양군",
+    "(재)담양군문화재단"
+   ],
+   "price_text": "무료(프리마켓 및 체험 프로그램 일부 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.3234228726,
+   "lng": 126.989650328,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260917144715",
+   "fp": "365aa7161b50",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3354966",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "용산 국가유산야행",
+   "url": null,
+   "start": "2026-09-11",
+   "end": "2026-09-12",
+   "region": "서울특별시 용산구",
+   "address": "서울특별시 용산구 효창원로 177-18 (효창동)",
+   "place": "서울 효창공원",
+   "tel": "02-458-3315",
+   "sponsors": [
+    "용산구청",
+    "㈜에스에이치네스크"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.5445089972,
+   "lng": 126.9618771947,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260909163951",
+   "fp": "853350648bec",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3346571",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "강경 국가유산야행",
+   "url": null,
+   "start": "2026-08-28",
+   "end": "2026-09-05",
+   "region": "충청남도 논산시",
+   "address": "충청남도 논산시 강경읍 중앙리 268",
+   "place": "강경근대역사문화거리",
+   "tel": "041-730-2971,3",
+   "sponsors": [
+    "논산시",
+    "(재)논산문화관광재단"
+   ],
+   "price_text": "무료 (일부 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.1615935,
+   "lng": 127.0173957,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "주관: 문화관광재단",
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260904170100",
+   "fp": "bf0241c67731",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4104786",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "대전 중구 국가유산야행",
+   "url": null,
+   "start": "2026-09-11",
+   "end": "2026-09-13",
+   "region": "대전광역시 중구",
+   "address": "대전광역시 중구 중앙로79번길",
+   "place": "대전 중구 원도심 일원",
+   "tel": "042-606-6281",
+   "sponsors": [
+    "대전광역시 중구청"
+   ],
+   "price_text": "무료 (일부 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.327868,
+   "lng": 127.4193445,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260903094320",
+   "fp": "b93339e9f809",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4106106",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "원주 국가유산야행",
+   "url": null,
+   "start": "2026-09-04",
+   "end": "2026-09-06",
+   "region": "강원특별자치도 원주시",
+   "address": "강원특별자치도 원주시 원일로 77 (일산동)",
+   "place": "원주 강원감영",
+   "tel": "033-764-3794",
+   "sponsors": [
+    "국가유산청, 강원특별자치도, 원주시",
+    "원주문화원"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.3483905496,
+   "lng": 127.9500706771,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260903005908",
+   "fp": "9eb68e3cd177",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2614763",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "공주 국가유산야행",
+   "url": null,
+   "start": "2026-09-04",
+   "end": "2026-09-06",
+   "region": "충청남도 공주시",
+   "address": "충청남도 공주시 우체국길 8",
+   "place": "공주 왕도심 일원 근대 국가유산(옛 공주읍사무소 등)",
+   "tel": "041-852-8063",
+   "sponsors": [
+    "국가유산청, 충청남도, 공주시",
+    "공주문화관광재단"
+   ],
+   "price_text": "무료(일부 프로그램 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.4543392909,
+   "lng": 127.1220001033,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "주관: 공주문화관광재단",
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    },
+    {
+     "id": "gongju-starlight-dinner",
+     "name": "공주 별빛만찬",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20260901155032",
+   "fp": "4ca8861efe20",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2755521",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "밀양 국가유산야행",
+   "url": null,
+   "start": "2026-04-24",
+   "end": "2026-04-26",
+   "region": "경상남도 밀양시",
+   "address": "경상남도 밀양시 중앙로 324 (내일동) 영남루",
+   "place": "영남루",
+   "tel": "055-355-0306",
+   "sponsors": [
+    "밀양시, 경상남도, 국가유산청",
+    "밀양시문화도시센터"
+   ],
+   "price_text": "무료 (일부 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.4917043222,
+   "lng": 128.7546840241,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260819142438",
+   "fp": "740312d520ee",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2608888",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "광주 국가유산야행",
+   "url": null,
+   "start": "2026-04-24",
+   "end": "2026-04-25",
+   "region": "전남광주통합특별시 동구",
+   "address": "전남광주통합특별시 동구 문화전당로 38 (광산동) 5·18민주광장 등",
+   "place": "5·18민주광장 등",
+   "tel": "062-608-2403",
+   "sponsors": [
+    "전남광주통합특별시 동구"
+   ],
+   "price_text": "무료(일부 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.1460465789,
+   "lng": 126.9192794131,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260819141025",
+   "fp": "b277c2024801",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4093783",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "홍성 국가유산야행",
+   "url": null,
+   "start": "2026-08-14",
+   "end": "2026-08-15",
+   "region": "충청남도 홍성군",
+   "address": "충청남도 홍성군 홍성읍 아문길 27",
+   "place": "홍성 홍주읍성 일원",
+   "tel": "041-634-8707",
+   "sponsors": [
+    "홍성군",
+    "(재)홍주문화관광재단"
+   ],
+   "price_text": "입장 무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.6017210412,
+   "lng": 126.6613891711,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "주관: 문화관광재단",
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260819131746",
+   "fp": "64760e83ba9c",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2541883",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "강릉 국가유산야행",
+   "url": null,
+   "start": "2026-08-14",
+   "end": "2026-08-16",
+   "region": "강원특별자치도 강릉시",
+   "address": "강원특별자치도 강릉시 임영로131번길 6 임영관",
+   "place": "강릉대도호부관아, 서부시장, 명주동 일원",
+   "tel": "033-823-3206",
+   "sponsors": [
+    "국가유산청,강원특별자치도, 강릉시",
+    "강릉문화원"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.7532215016,
+   "lng": 128.8920940489,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260819131329",
+   "fp": "e36b50a323a4",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:1916616",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "수원 국가유산야행",
+   "url": null,
+   "start": "2026-08-14",
+   "end": "2026-08-30",
+   "region": "경기도 수원시 팔달구",
+   "address": "경기도 수원시 수원천로392번길",
+   "place": "수원화성 일원",
+   "tel": "031-290-3562~5",
+   "sponsors": [
+    "수원특례시",
+    "(재)수원문화재단"
+   ],
+   "price_text": "입장료 무료(일부 체험프로그램 유료)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.286645,
+   "lng": 127.0197179,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.6,
+     "reason": "이름 일부 일치(국가유산야행)"
+    }
+   ],
+   "modified": "20260819130713",
+   "fp": "36788e6ef6d2",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
   {
    "id": "tourapi:4088149",
    "source": "tourapi",
+   "kind": "new",
    "title": "발코니 뮤직쇼 앤 스트릿 페스타",
    "url": null,
    "start": "2026-12-05",
@@ -41,8 +903,220 @@
    "updated": false
   },
   {
+   "id": "tourapi:3315407",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 제4차 제물포웨이브마켓",
+   "url": null,
+   "start": "2026-11-21",
+   "end": "2026-11-22",
+   "region": "인천광역시 제물포구",
+   "address": "인천광역시 제물포구 월미로 33 (북성동1가)",
+   "place": "상상플랫폼",
+   "tel": "010-9265-3796",
+   "sponsors": [
+    "인천광역시",
+    "인천관광공사"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.4760834131,
+   "lng": 126.6146527143,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 인천관광공사"
+   ],
+   "related": [
+    {
+     "id": "incheon-gaehangjang-yahaeng",
+     "name": "인천개항장 국가유산 야행",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20261112113745",
+   "fp": "48f7697d4030",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3524290",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "하숙동 1번지",
+   "url": null,
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "region": "충청남도 공주시",
+   "address": "충청남도 공주시 당간지주길 21 (반죽동)",
+   "place": "공주 하숙마을",
+   "tel": "041-852-1321",
+   "sponsors": [
+    "공주시, 공주문화관광재단",
+    "공주문화관광재단"
+   ],
+   "price_text": "무료 (일부 체험비 별도)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.4521815731,
+   "lng": 127.1231838902,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 공주문화관광재단"
+   ],
+   "related": [
+    {
+     "id": "gongju-starlight-dinner",
+     "name": "공주 별빛만찬",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20261029164324",
+   "fp": "a46b2ceae1be",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4122301",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "부산돼지국밥대전",
+   "url": null,
+   "start": "2026-10-16",
+   "end": "2026-10-18",
+   "region": "부산광역시 남구",
+   "address": "부산광역시 남구 남동천로 128 (문현동) BIFC2 3층",
+   "place": "나우어라이빙(NOW ARRIVING)",
+   "tel": "070-4129-1082",
+   "sponsors": [
+    "부산광역시, 부산관광공사"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.148215631,
+   "lng": 129.0643020394,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 부산관광공사"
+   ],
+   "related": [
+    {
+     "id": "busan-byeolbada-night-festa",
+     "name": "별바다부산 나이트 페스타",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시도"
+    }
+   ],
+   "modified": "20261014131256",
+   "fp": "1e6edc4f6e47",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2877244",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "웰컴투신관동",
+   "url": null,
+   "start": "2026-10-09",
+   "end": "2026-10-10",
+   "region": "충청남도 공주시",
+   "address": "충청남도 공주시 공주대학로 92 (신관동)",
+   "place": "신관동",
+   "tel": "041-852-1321",
+   "sponsors": [
+    "공주시, 공주문화관광재단",
+    "공주문화관광재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.4731467766,
+   "lng": 127.1378517748,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 공주문화관광재단"
+   ],
+   "related": [
+    {
+     "id": "gongju-starlight-dinner",
+     "name": "공주 별빛만찬",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20261002174938",
+   "fp": "a856cd0d9c0d",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:507480",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "한산모시문화제",
+   "url": null,
+   "start": "2026-06-12",
+   "end": "2026-06-14",
+   "region": "충청남도 서천군",
+   "address": "충청남도 서천군 한산면 충절로 1089 한산모시관",
+   "place": "한산모시관",
+   "tel": "041-957-9045",
+   "sponsors": [
+    "서천군",
+    "(재)서천문화관광재단, 한산모시문화제추진위원회"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.0798791496,
+   "lng": 126.7986906635,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "주관: 서천문화관광재단"
+   ],
+   "related": [
+    {
+     "id": "seocheon-hansan-night",
+     "name": "한산한 밤",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    },
+    {
+     "id": "janghang-1931-night",
+     "name": "장항 1931 밤의 기행",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    },
+    {
+     "id": "seocheon-heritage-night",
+     "name": "서천 국가유산야행",
+     "score": 0.5,
+     "reason": "주관기관 일치 · 같은 시군구"
+    }
+   ],
+   "modified": "20260804154147",
+   "fp": "4d5b021bdef5",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
    "id": "tourapi:3432658",
    "source": "tourapi",
+   "kind": "new",
    "title": "함평 겨울빛축제",
    "url": null,
    "start": "2026-12-18",
@@ -76,6 +1150,7 @@
   {
    "id": "tourapi:2048902",
    "source": "tourapi",
+   "kind": "new",
    "title": "해운대 빛축제",
    "url": null,
    "start": "2026-11-28",
@@ -135,6 +1210,962 @@
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "updated": false
+  },
+  {
+   "id": "tourapi:588175",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "포항국제불빛축제",
+   "url": null,
+   "start": "2026-11-19",
+   "end": "2026-11-21",
+   "region": "경상북도 포항시 북구",
+   "address": "경상북도 포항시 북구 해안로 48 (항구동) 영일대해수욕장",
+   "place": "영일대해수욕장",
+   "tel": "054-289-7852~6",
+   "sponsors": [
+    "포항시",
+    "포항문화재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.0530051077,
+   "lng": 129.3775942753,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제"
+   ],
+   "related": [],
+   "modified": "20261116141226",
+   "fp": "e4ef3d641a92",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2034167",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "평택호 물빛축제",
+   "url": null,
+   "start": "2026-09-12",
+   "end": "2026-09-12",
+   "region": "경기도 평택시",
+   "address": "경기도 평택시 현덕면 평택호길 159",
+   "place": "평택호 관광단지 일원 (한국소리터, 모래톱공원)",
+   "tel": "031-669-0964",
+   "sponsors": [
+    "평택시",
+    "평택호 물빛축제 추진위원회, 평택시문화재단, 평택예총"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.9214412612,
+   "lng": 126.9222261083,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제"
+   ],
+   "related": [],
+   "modified": "20261103140637",
+   "fp": "067a0ff6add4",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4127746",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 남산 야간 트래킹 「반짝반짝 남산밤길」",
+   "url": null,
+   "start": "2026-10-21",
+   "end": "2026-11-21",
+   "region": "서울특별시 중구",
+   "address": "서울특별시 중구 퇴계로34길 28 (필동2가)",
+   "place": "남산골한옥마을 및 남산 일대",
+   "tel": "02-6052-1002",
+   "sponsors": [
+    "서울시",
+    "㈜플로티브"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령 ※ 어린이 및 보행 취약 참가자는 보호자 동반 권장",
+   "lat": 37.55954227,
+   "lng": 126.9947387353,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야간"
+   ],
+   "related": [],
+   "modified": "20261016095844",
+   "fp": "be8f972552aa",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3537267",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "백년나이트 야시장 「26년 10월 : WICKED」",
+   "url": null,
+   "start": "2026-10-30",
+   "end": "2026-10-31",
+   "region": "서울특별시 강북구",
+   "address": "서울특별시 강북구 한천로144길 16 (수유동)",
+   "place": "강북구 백년시장",
+   "tel": "02-903-9110",
+   "sponsors": [
+    "중소벤처기업부, 소상공인시장진흥공단, 서울특별시, 강북구",
+    "백년시장 문화관광형시장 육성사업단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 37.641720888,
+   "lng": 127.0259140093,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야시장",
+    "제목: 나이트"
+   ],
+   "related": [],
+   "modified": "20261016094628",
+   "fp": "f6fc14ddd9a7",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2862358",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "노원달빛산책",
+   "url": null,
+   "start": "2026-10-16",
+   "end": "2026-11-08",
+   "region": "서울특별시 노원구",
+   "address": "서울특별시 노원구 동일로 1322-70 (상계동) 당현천 일원",
+   "place": "당현천 일원",
+   "tel": "02-2289-346102-2116-7143",
+   "sponsors": [
+    "재단법인 노원문화재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.6494434001,
+   "lng": 127.0656870873,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 달빛"
+   ],
+   "related": [],
+   "modified": "20261015140207",
+   "fp": "3c4c3bbec335",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4099101",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "불취무귀야시장 시즌2",
+   "url": null,
+   "start": "2026-10-10",
+   "end": "2026-10-31",
+   "region": "경기도 수원시 팔달구",
+   "address": "경기도 수원시 팔달구 팔달문로 9 (팔달로2가)",
+   "place": "팔달문 고객지원센터 광장 / 지동교 일원",
+   "tel": "031-8001-1101",
+   "sponsors": [
+    "수원특례시",
+    "수원도시재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 37.277751177,
+   "lng": 127.0184725227,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야시장"
+   ],
+   "related": [],
+   "modified": "20261014110701",
+   "fp": "dddd114eff9c",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3551206",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "광명동굴 빛 축제",
+   "url": null,
+   "start": "2026-10-16",
+   "end": "2026-10-17",
+   "region": "경기도 광명시",
+   "address": "경기도 광명시 가학로 85번길 광명동굴 일원",
+   "place": "광명동굴 일원",
+   "tel": "070-4277-8902",
+   "sponsors": [
+    "광명시",
+    "광명도시공사"
+   ],
+   "price_text": "무료(광명동굴 입장료 및 시설 이용료는 홈페이지 참고)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.4210442021,
+   "lng": 126.8627080043,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제"
+   ],
+   "related": [],
+   "modified": "20261013174355",
+   "fp": "c6d36813cdf8",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4120452",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 남산 나이트 페스티벌",
+   "url": null,
+   "start": "2026-10-23",
+   "end": "2026-11-14",
+   "region": "서울특별시 중구",
+   "address": "서울특별시 중구 회현동1가 100-115",
+   "place": "남산공원 백범광장",
+   "tel": "070-5226-0759",
+   "sponsors": [
+    "서울시",
+    "서울시"
+   ],
+   "price_text": "무료 (사전 예약 시 보증금 납부 후 참석 시 전액 환불)",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 37.5548284375,
+   "lng": 126.9792487046,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 나이트"
+   ],
+   "related": [],
+   "modified": "20261012110109",
+   "fp": "9cbd63b3e318",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3554702",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 원도심 야간여행 ‘섬夜시즌’",
+   "url": null,
+   "start": "2026-10-17",
+   "end": "2026-10-18",
+   "region": "제주특별자치도 제주시",
+   "address": "제주특별자치도 제주시 중앙로 1 (건입동)",
+   "place": "제주시 탑동광장",
+   "tel": "064-741-8754",
+   "sponsors": [
+    "제주특별자치도",
+    "제주특별자치도관광협회"
+   ],
+   "price_text": "무료 ※ 나이트워크 선착순 사전신청 참가비 5,000원",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 33.5181484529,
+   "lng": 126.5251247992,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야간"
+   ],
+   "related": [],
+   "modified": "20261008132457",
+   "fp": "9df44e781c63",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4114185",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 광주미식주간",
+   "url": null,
+   "start": "2026-10-02",
+   "end": "2026-10-11",
+   "region": "전남광주통합특별시 동구",
+   "address": "전남광주통합특별시 동구 문화전당로 38 (광산동)",
+   "place": "국립아시아문화전당 및 광주 일원",
+   "tel": "062-611-3642",
+   "sponsors": [
+    "전남광주통합특별시",
+    "광주관광공사"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 35.1470573042,
+   "lng": 126.920031435,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 미식"
+   ],
+   "related": [],
+   "modified": "20260922102853",
+   "fp": "dbb2ffd090ff",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2539802",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "홍천강 별빛음악 맥주축제",
+   "url": null,
+   "start": "2026-08-05",
+   "end": "2026-08-09",
+   "region": "강원특별자치도 홍천군",
+   "address": "강원특별자치도 홍천군 홍천읍 갈마곡리 501 도시산림공원 토리숲",
+   "place": "도시산림공원 토리숲",
+   "tel": "033-439-5800",
+   "sponsors": [
+    "홍천군",
+    "(재)홍천문화재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.689158,
+   "lng": 127.893014,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 별빛"
+   ],
+   "related": [],
+   "modified": "20260904132558",
+   "fp": "76fc649f2a75",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4106719",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 달빛 음악공감",
+   "url": null,
+   "start": "2026-09-11",
+   "end": "2026-10-17",
+   "region": "대전광역시 서구",
+   "address": "대전광역시 서구 도안동로 246 (도안동)",
+   "place": "갑천생태호수공원 / 은구비공원 / 우리들공원 / 동춘당공원 / 대동천",
+   "tel": "042-480-1073",
+   "sponsors": [
+    "대전광역시",
+    "(재)대전문화재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 36.3266036648,
+   "lng": 127.3515672497,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 달빛"
+   ],
+   "related": [],
+   "modified": "20260902135458",
+   "fp": "5dbb1bc0c38d",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3359644",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "석계역 달빛야시장",
+   "url": null,
+   "start": "2026-09-19",
+   "end": "2026-09-19",
+   "region": "서울특별시 노원구",
+   "address": "서울특별시 노원구 월계동 56-5 석계역 문화공원 일대",
+   "place": "석계역 문화공원",
+   "tel": "02-2116-3487",
+   "sponsors": [
+    "노원구"
+   ],
+   "price_text": "부스별로 상이함",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.615291,
+   "lng": 127.06423,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야시장",
+    "제목: 달빛"
+   ],
+   "related": [],
+   "modified": "20260831095911",
+   "fp": "f1122ee396e4",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4098571",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "가야테마파크 빛 축제 빛을 향한 항해",
+   "url": null,
+   "start": "2026-08-14",
+   "end": "2026-08-23",
+   "region": "경상남도 김해시",
+   "address": "경상남도 김해시 가야테마길 161 (어방동)",
+   "place": "김해가야테마파크",
+   "tel": "055-340-7900~1",
+   "sponsors": [
+    "김해문화관광재단"
+   ],
+   "price_text": "유료(2,000원)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.2516381404,
+   "lng": 128.8937552774,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제",
+    "주관: 문화관광재단"
+   ],
+   "related": [],
+   "modified": "20260813124849",
+   "fp": "b9ffd64b6f93",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3498395",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 나이트레이스 인 부산",
+   "url": null,
+   "start": "2026-08-01",
+   "end": "2026-08-01",
+   "region": "부산광역시 수영구",
+   "address": "부산광역시 수영구 광안해변로 219 (광안동)",
+   "place": "광안리 해수욕장 / 벡스코",
+   "tel": "051-740-4116",
+   "sponsors": [
+    "KNN",
+    "KNN"
+   ],
+   "price_text": "- S플러스 그룹 : 130,000원 - S그룹 : 80,000원 - A~F(일반) 그룹 : 60,000원",
+   "booking_text": null,
+   "age_text": "만 16세 이상",
+   "lat": 35.1537727886,
+   "lng": 129.1185199367,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 나이트"
+   ],
+   "related": [],
+   "modified": "20260804095538",
+   "fp": "74db1954e9a5",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3483727",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "서대문 봄빛축제",
+   "url": null,
+   "start": "2026-04-03",
+   "end": "2026-04-05",
+   "region": "서울특별시 서대문구",
+   "address": "서울특별시 서대문구 모래내로 370 (홍은동) 안산 ~ 홍제천 일대",
+   "place": "안산 ~ 홍제천 일대",
+   "tel": "02-330-1410",
+   "sponsors": [
+    "서대문구"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.5819527178,
+   "lng": 126.937032936,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제"
+   ],
+   "related": [],
+   "modified": "20260803112639",
+   "fp": "b6e0c7bef3a5",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4090201",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "가든 나이트 마켓",
+   "url": null,
+   "start": "2026-07-29",
+   "end": "2026-08-29",
+   "region": "울산광역시 남구",
+   "address": "울산광역시 남구 대공원로 94 (옥동)",
+   "place": "울산대공원 잔디광장",
+   "tel": "052-255-1823",
+   "sponsors": [
+    "울산문화관광재단",
+    "울산문화관광재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 35.5310582726,
+   "lng": 129.2938457635,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 나이트",
+    "주관: 문화관광재단"
+   ],
+   "related": [],
+   "modified": "20260722161226",
+   "fp": "76f47cc87d00",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2657619",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 화성행궁 야간개장",
+   "url": null,
+   "start": "2026-05-01",
+   "end": "2026-11-01",
+   "region": "경기도 수원시 팔달구",
+   "address": "경기도 수원시 팔달구 정조로 825 (남창동)",
+   "place": "화성행궁",
+   "tel": "031-290-3600",
+   "sponsors": [
+    "수원시",
+    "수원문화재단"
+   ],
+   "price_text": "- 성인 2,000원- 청소년/군인 1,500원- 어린이 1,000원",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 37.2818163237,
+   "lng": 127.0163732353,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야간"
+   ],
+   "related": [],
+   "modified": "20260703094018",
+   "fp": "09c69ffa3c27",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2497537",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 한강나이트워크42K with 토레타!",
+   "url": null,
+   "start": "2026-08-01",
+   "end": "2026-08-02",
+   "region": "서울특별시 영등포구",
+   "address": "서울특별시 영등포구 여의공원로 68 (여의도동)",
+   "place": "여의도한강공원 녹음수광장",
+   "tel": "070-4705-2008",
+   "sponsors": [
+    "㈜블렌트",
+    "㈜어반씨앤에스"
+   ],
+   "price_text": "- 14K 46,000원- 22K 54,000원- 42K 62,000원",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.524979,
+   "lng": 126.937696,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 나이트"
+   ],
+   "related": [],
+   "modified": "20260625113006",
+   "fp": "533369df5b03",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2991394",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 부산나이트워크42K with dsec",
+   "url": null,
+   "start": "2026-08-29",
+   "end": "2026-08-30",
+   "region": "부산광역시 해운대구",
+   "address": "부산광역시 해운대구 수영강변대로 85 (우동)",
+   "place": "APEC나루공원",
+   "tel": "070-4705-2008",
+   "sponsors": [
+    "부산일보사, 어반씨앤에스",
+    "㈜블렌트"
+   ],
+   "price_text": "- 8K 38,000원- 16K 42,000원- 24K 49,000원- 42K 59,000원",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.1679082179,
+   "lng": 129.1273173184,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 나이트"
+   ],
+   "related": [],
+   "modified": "20260625112917",
+   "fp": "966d4c2ee784",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4065756",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 N서울타워 글로벌 나이트워크",
+   "url": null,
+   "start": "2026-06-13",
+   "end": "2026-07-11",
+   "region": "서울특별시 중구",
+   "address": "서울특별 중구 회현동1가 100-115 백범광장",
+   "place": "백범광장",
+   "tel": "02-554-9795",
+   "sponsors": [
+    "CJ푸드빌",
+    "좋은날지디기획"
+   ],
+   "price_text": "60,000원",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.555064,
+   "lng": 126.979198,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 나이트"
+   ],
+   "related": [],
+   "modified": "20260602135443",
+   "fp": "3b5bbd3042d1",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:4069159",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "stay night, 별빛따라 걷는 영덕의 밤",
+   "url": null,
+   "start": "2026-06-13",
+   "end": "2026-06-13",
+   "region": "경상북도 영덕군",
+   "address": "경상북도 영덕군 영덕읍 해맞이길 254-20",
+   "place": "영덕신재생에너지전시관 주차장",
+   "tel": "054-730-5852",
+   "sponsors": [
+    "영덕군",
+    "(재)영덕문화관광재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 36.4226711214339,
+   "lng": 129.419714112622,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 별빛",
+    "주관: 문화관광재단"
+   ],
+   "related": [],
+   "modified": "20260529161835",
+   "fp": "19fb4d5b9daa",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2823481",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "아산외암마을야행",
+   "url": null,
+   "start": "2026-05-29",
+   "end": "2026-05-31",
+   "region": "충청남도 아산시",
+   "address": "충청남도 아산시 외암민속길 5",
+   "place": "아산 외암민속마을 및 저작거리 일원",
+   "tel": "070-4122-6809",
+   "sponsors": [
+    "아산시, 국가유산청",
+    "㈜엔웍스"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 36.7302629464775,
+   "lng": 127.013835851938,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "국가유산 야행"
+   ],
+   "related": [],
+   "modified": "20260528155552",
+   "fp": "8201199b128d",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3492561",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "만석거 새빛축제",
+   "url": null,
+   "start": "2026-04-03",
+   "end": "2026-04-12",
+   "region": "경기도 수원시 장안구",
+   "address": "경기도 수원시 장안구 정조로 1085 (송죽동)",
+   "place": "만석거(만석공원) 일원",
+   "tel": "031-5191-3084",
+   "sponsors": [
+    "수원시 관광과"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.30118807213841,
+   "lng": 127.00300050292128,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제"
+   ],
+   "related": [],
+   "modified": "20260520151613",
+   "fp": "5bbf6a5f65a6",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3116066",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "한강야경투어",
+   "url": null,
+   "start": "2026-05-01",
+   "end": "2026-09-19",
+   "region": "서울특별시 영등포구",
+   "address": "서울특별시 영등포구 여의동로 330 (여의도동)",
+   "place": "여의도한강공원",
+   "tel": "02-6953-9239",
+   "sponsors": [
+    "서울시 미래한강본부",
+    "서울시 미래한강본부"
+   ],
+   "price_text": "무료 (추첨제)",
+   "booking_text": null,
+   "age_text": "전 연령",
+   "lat": 37.526347853294425,
+   "lng": 126.93359519306124,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야경"
+   ],
+   "related": [],
+   "modified": "20260424091626",
+   "fp": "3012f5ffd9ca",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:2865122",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "현충사 달빛야행",
+   "url": null,
+   "start": "2026-05-01",
+   "end": "2026-05-03",
+   "region": "충청남도 아산시",
+   "address": "충청남도 아산시 염치읍 현충사길 126 현충사",
+   "place": "현충사",
+   "tel": "041-540-2428",
+   "sponsors": [
+    "아산시, 국가유산청 현충사관리소",
+    "(재)아산문화재단"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 19.694477084885456,
+   "lng": 117.99260273191031,
+   "heritage": true,
+   "priority": false,
+   "matched": [
+    "제목: 달빛"
+   ],
+   "related": [],
+   "modified": "20260420142929",
+   "fp": "88da631d7080",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:1291408",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "창덕궁 달빛기행",
+   "url": null,
+   "start": "2026-04-16",
+   "end": "2026-05-31",
+   "region": "서울특별시 종로구",
+   "address": "서울특별시 종로구 율곡로 99 (와룡동) 창덕궁",
+   "place": "창덕궁",
+   "tel": "1522-2295",
+   "sponsors": [
+    "국가유산청 궁능유적본부",
+    "국가유산진흥원"
+   ],
+   "price_text": "유료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 37.57765074254216,
+   "lng": 126.99023063100555,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 달빛"
+   ],
+   "related": [],
+   "modified": "20260323144353",
+   "fp": "ceb7b4c63378",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3483210",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "2026 군산 은파벚꽃야시장",
+   "url": null,
+   "start": "2026-03-28",
+   "end": "2026-04-12",
+   "region": "전북특별자치도 군산시",
+   "address": "전북특별자치도 군산시 은파순환길 9 (나운동)",
+   "place": "은파호수공원",
+   "tel": "010-9267-4166",
+   "sponsors": [
+    "유레카협동조합"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.9553379706799,
+   "lng": 126.6890172073116,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 야시장"
+   ],
+   "related": [],
+   "modified": "20260312091931",
+   "fp": "be727b7cee82",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
+  },
+  {
+   "id": "tourapi:3472311",
+   "source": "tourapi",
+   "kind": "history",
+   "title": "양양 낙산해변 달빛 모닥불축제",
+   "url": null,
+   "start": "2026-02-28",
+   "end": "2026-03-01",
+   "region": "강원특별자치도 양양군",
+   "address": "강원특별자치도 양양군 강현면 해맞이길 59 낙산해변 행정봉사실 앞 백사장",
+   "place": "양양 낙산해변 B지구",
+   "tel": "033-671-3803",
+   "sponsors": [
+    "양양군",
+    "(재)양양문화재단"
+   ],
+   "price_text": "10,000원(고고양양 App에서 사전 예약)",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 38.11692059825798,
+   "lng": 128.63388197500288,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 달빛"
+   ],
+   "related": [],
+   "modified": "20260202095145",
+   "fp": "9fe085f622a9",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "updated": false
   }
  ],
  "report": {
@@ -142,14 +2173,15 @@
    "events": 61,
    "detail_calls": 0,
    "detail_cached": 15,
-   "candidates": 4
+   "candidates": 3,
+   "archived_new": 7
   },
   "naver_news": "건너뜀: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음",
   "merge": {
    "added": 0,
    "updated": 0,
    "pruned": 0,
-   "inbox": 4
+   "inbox": 59
   }
  }
 }

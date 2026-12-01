@@ -429,7 +429,7 @@ function viewInbox() {
     !isKnown(c, known) &&
     (opt.showIgnored || !ignored.has(c.id)) &&
     (showHeritage || !c.heritage) &&
-    (!opt.src || c.source === opt.src));
+    (!opt.src || (opt.src === "history" ? c.kind === "history" : c.source === opt.src && c.kind !== "history")));
   const programs = [...DB.programs].sort((a, b) => a.name.localeCompare(b.name, "ko"));
   const cards = list.map((c) => candidateCard(c, { programs, ignored, open: INBOX_OPEN, today: TODAY })).join("");
   const sel = (v, label) => `<option value="${v}" ${opt.src === v ? "selected" : ""}>${label}</option>`;
@@ -439,7 +439,7 @@ function viewInbox() {
     <h2>새 소식 <small>검토할 후보 ${pendingCandidates().length}개</small></h2>
     <p class="small muted">자동 수집(매일 아침)된 후보입니다. ①·②를 누르면 <code>programs.yaml</code>에 붙여 넣을 YAML이 나옵니다. 붙여 넣은 출처가 반영되면 다음 빌드부터 여기서 사라집니다(지금까지 ${knownCount}개 처리됨). 후보는 14일 뒤 자동 정리됩니다.</p>
     <div class="tl-opts">
-      <label class="small">소스 <select data-inbox-src>${sel("", "전체")}${sel("tourapi", "TourAPI 행사")}${sel("naver_news", "뉴스")}</select></label>
+      <label class="small">소스 <select data-inbox-src>${sel("", "전체")}${sel("tourapi", "TourAPI 새 행사")}${sel("history", "과거 개최 기록")}${sel("naver_news", "뉴스")}</select></label>
       <label class="toggle"><input type="checkbox" data-inbox-ign ${opt.showIgnored ? "checked" : ""}> 무시한 것도 보기</label>
       ${heritageToggle(showHeritage)}
     </div>

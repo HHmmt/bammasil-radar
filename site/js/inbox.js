@@ -57,7 +57,7 @@ export function programYaml(c, today) {
   return [
     `- id: ${slug(c)}   # 영문 소문자·하이픈으로 바꿔도 됨`,
     `  name: ${q(name)}   # 이름 다듬기`,
-    `  organizer: ${q((c.sponsors || []).join(" / ") || null)}`,
+    `  organizer: ${q([...new Set(c.sponsors || [])].join(" / ") || null)}`,
     `  sponsor: null`,
     `  category: night_etc   # night_city | meal | stay | support | night_etc | heritage_night`,
     `  region: {sido: ${q(sido)}, sigungu: ${q(sigungu)}, lat: null, lng: null}`,
@@ -91,7 +91,7 @@ export function candidateCard(c, { programs, ignored, open, today }) {
   if (c.region) meta.push(`📍 ${esc(c.region)}`);
   if (c.place) meta.push(esc(c.place));
   const facts = [];
-  if (c.sponsors?.length) facts.push(`주최·주관: ${esc(c.sponsors.join(" / "))}`);
+  if (c.sponsors?.length) facts.push(`주최·주관: ${esc([...new Set(c.sponsors)].join(" / "))}`);
   if (c.price_text) facts.push(`요금: ${esc(c.price_text)}`);
   if (c.booking_text) facts.push(`예매: ${esc(c.booking_text)}`);
   const rel = (c.related || []).map((r) =>
@@ -123,7 +123,9 @@ export function candidateCard(c, { programs, ignored, open, today }) {
   <article class="card cand ${isIgnored ? "ignored" : ""}" id="c-${esc(c.id)}">
     <div class="card-top">
       <span>
-        <span class="chip">${esc(SOURCE_LABEL[c.source] || c.source)}</span>
+        ${c.kind === "history"
+          ? `<span class="chip hist-chip">📜 ${esc((c.start || "").slice(0, 4))} 개최 기록</span>`
+          : `<span class="chip">${esc(SOURCE_LABEL[c.source] || c.source)}</span>`}
         ${c.priority ? '<span class="badge st-open">우선</span>' : ""}
         ${c.updated ? '<span class="badge st-announced">변경</span>' : ""}
         ${c.heritage ? '<span class="badge st-ended">국가유산 야행</span>' : ""}

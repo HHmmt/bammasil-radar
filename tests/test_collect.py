@@ -116,6 +116,29 @@ class CollectMockTest(unittest.TestCase):
         self.assertEqual(s4["updated"], 1)
         self.assertTrue(c4["items"][0]["updated"])
 
+    def test_archive_and_history_kind(self):
+        archive = {}
+        items, st = collect.collect_tourapi(tourapi.mock_fetcher(FIX), PROGRAMS, KW, dt.date(2027, 12, 31), {},
+                                            start=dt.date(2027, 1, 1), end=dt.date(2027, 12, 31), archive=archive)
+        # 키워드와 상관없이 모든 행사가 보관됨
+        self.assertEqual((len(archive), st["archived_new"]), (7, 7))
+        self.assertEqual(archive["9000004"]["title"], "[목업] 서울 봄꽃 축제")
+        self.assertEqual(archive["9000004"]["region"], "서울특별시 종로구")
+        # 이미 끝난 행사는 '과거 기록'
+        self.assertTrue(all(i["kind"] == "history" for i in items))
+        # 다시 보관하면 first_seen 유지, 새로 들어온 건 0
+        _, st2 = collect.collect_tourapi(tourapi.mock_fetcher(FIX), PROGRAMS, KW, dt.date(2028, 1, 1), {},
+                                         archive=archive)
+        self.assertEqual(st2["archived_new"], 0)
+        self.assertEqual(archive["9000004"]["first_seen"], "2027-12-31")
+
+    def test_history_kept_longer(self):
+        h = {"id": "tourapi:1", "kind": "history", "title": "a", "related": [], "matched": []}
+        n = {"id": "tourapi:2", "kind": "new", "title": "b", "related": [], "matched": []}
+        c, seen, _ = collect.merge({"items": []}, [h, n], {}, dt.date(2026, 12, 1))
+        c, seen, st = collect.merge(c, [], seen, dt.date(2027, 1, 15))   # 45일 뒤
+        self.assertEqual([i["id"] for i in c["items"]], ["tourapi:1"])
+
     def test_main_writes_files(self):
         with tempfile.TemporaryDirectory() as d:
             rc = collect.main(["--mock", str(FIX.parent), "--data-dir", d, "--today", "2026-12-01"])
@@ -124,6 +147,8 @@ class CollectMockTest(unittest.TestCase):
             self.assertEqual(len(data["items"]), 5 + 3)   # TourAPI 5 + 뉴스 3
             self.assertTrue((Path(d) / "seen.json").exists())
             self.assertTrue((Path(d) / "cache" / "tourapi_intro.json").exists())
+            arch = json.loads((Path(d) / "archive" / "tourapi_events.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(arch), 7)
 
 
 class NaverMockTest(unittest.TestCase):
