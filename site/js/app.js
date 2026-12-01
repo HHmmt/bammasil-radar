@@ -445,7 +445,23 @@ function viewInbox() {
     </div>
     ${cards || emptyState(CANDS.length ? "검토할 후보가 없습니다." : "아직 수집된 후보가 없습니다. API 키를 등록하면 매일 아침 채워집니다(README 참고).")}
     <p class="muted small">마지막 수집: ${esc(DB.cand_updated || "없음")}</p>
+    ${reportLines(DB.cand_report)}
   </section>`;
+}
+
+function reportLines(rep) {
+  if (!rep) return "";
+  const label = { tourapi: "TourAPI 행사", naver_news: "네이버 뉴스" };
+  const lines = Object.entries(label).map(([k, name]) => {
+    const v = rep[k];
+    if (v === undefined) return "";
+    if (typeof v === "string") return `<li>${name}: ${esc(v)}</li>`;
+    const body = k === "tourapi"
+      ? `행사 ${v.events}건 확인 → 후보 ${v.candidates}건 (주최·주관 조회 ${v.detail_calls}회)`
+      : `검색어 ${v.queries}개, 기사 ${v.articles}건 → ${v.kept}건`;
+    return `<li>${name}: ${esc(body)}</li>`;
+  }).join("");
+  return `<ul class="small muted report">${lines}</ul>`;
 }
 
 function inboxAction(btn) {
@@ -569,7 +585,7 @@ async function boot() {
       fetch("data/watchlist.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({ watch: [] })),
       fetch("data/candidates.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({ items: [] })),
     ]);
-    DB = { ...db, watch: watch.watch || [], cand_updated: cands.updated_at || null };
+    DB = { ...db, watch: watch.watch || [], cand_updated: cands.updated_at || null, cand_report: cands.report || null };
     CANDS = cands.items || [];
     BY_ID = new Map(DB.programs.map((p) => [p.id, p]));
     const saved = store.get(STAR_KEY, null);

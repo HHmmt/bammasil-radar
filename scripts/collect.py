@@ -276,6 +276,7 @@ def main(argv=None):
     seen = read_json(data / "seen.json", {})
     merged, seen, mstats = merge(existing, new_items, seen, today)
     report["merge"] = mstats
+    merged["report"] = report   # 인박스 화면에 '마지막 수집 결과'로 표시
 
     if not args.dry_run:
         write_json(data / "candidates.json", merged)
