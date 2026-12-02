@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T17:31:11+09:00",
+ "updated_at": "2026-12-03T02:16:02+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -868,8 +868,8 @@
    "kind": "new",
    "title": "발코니 뮤직쇼 앤 스트릿 페스타",
    "url": null,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
    "region": "부산광역시 중구",
    "address": "부산광역시 중구 광복로 72-1 (광복동2가) 광복로 일원",
    "place": "부산광역시 중구 광복로 일원",
@@ -896,11 +896,11 @@
      "reason": "주관기관 일치 · 같은 시도"
     }
    ],
-   "modified": "20261119164041",
-   "fp": "e51bd0e8e3dd",
+   "modified": "20261201163837",
+   "fp": "157884780f6d",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "updated": false
+   "last_seen": "2026-12-03",
+   "updated": true
   },
   {
    "id": "tourapi:3315407",
@@ -1144,7 +1144,7 @@
    "modified": "20261116163511",
    "fp": "67ebe677b8ca",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "updated": false
   },
   {
@@ -1176,7 +1176,7 @@
    "modified": "20261113092055",
    "fp": "33ea65123668",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "updated": false
   },
   {
@@ -2170,11 +2170,11 @@
  ],
  "report": {
   "tourapi": {
-   "events": 61,
-   "detail_calls": 0,
-   "detail_cached": 15,
+   "events": 64,
+   "detail_calls": 3,
+   "detail_cached": 13,
    "candidates": 3,
-   "archived_new": 7
+   "archived_new": 3
   },
   "naver_news": "건너뜀: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음",
   "merge": {

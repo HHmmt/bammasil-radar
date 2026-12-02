@@ -1988,5 +1988,35 @@
   "usetimefestival": "무료",
   "playtime": "22:00~00:10",
   "agelimit": ""
+ },
+ "4088149:20261201163837": {
+  "sponsor1": "부산광역시",
+  "sponsor2": "부산관광공사",
+  "eventplace": "부산광역시 중구 광복로 일원",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료 (일부 체험 프로그램 유료)",
+  "playtime": "16:00 ~ 21:00",
+  "agelimit": ""
+ },
+ "3576410:20261201142204": {
+  "sponsor1": "부산광역시 중구청",
+  "sponsor2": "",
+  "eventplace": "부산 광복로, 광복중앙로 일원",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "입장 무료",
+  "playtime": "17:30 ~ 22:30",
+  "agelimit": ""
+ },
+ "3522322:20261201103033": {
+  "sponsor1": "한국빈티지문화협회",
+  "sponsor2": "글로리(마켓키지)",
+  "eventplace": "인천 상상플랫폼 1관·2관·라운지",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "- 온라인 예매 8,000원- 현장 구매 10,000원※ 무료- 초등학생 이하",
+  "playtime": "11:00~19:00",
+  "agelimit": "전 연령"
  }
 }
