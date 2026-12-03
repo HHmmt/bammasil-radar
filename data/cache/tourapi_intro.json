@@ -2018,5 +2018,55 @@
   "usetimefestival": "- 온라인 예매 8,000원- 현장 구매 10,000원※ 무료- 초등학생 이하",
   "playtime": "11:00~19:00",
   "agelimit": "전 연령"
+ },
+ "4185155:20261203182013": {
+  "sponsor1": "강릉시, 문화체육관광부, 강원특별자치도",
+  "sponsor2": "강릉문화재단",
+  "eventplace": "성남동 공영주차장",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료",
+  "playtime": "11:00~21:00",
+  "agelimit": "전 연령"
+ },
+ "140682:20261203140322": {
+  "sponsor1": "서면개발위원회",
+  "sponsor2": "",
+  "eventplace": "서천 마량진항",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료",
+  "playtime": "17:00~24:00",
+  "agelimit": ""
+ },
+ "674023:20261203110331": {
+  "sponsor1": "강릉시",
+  "sponsor2": "",
+  "eventplace": "주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료",
+  "playtime": "21:00~00:30(07:00~08:00)",
+  "agelimit": ""
+ },
+ "2702333:20261202151829": {
+  "sponsor1": "부산경남 대표방송 KNN",
+  "sponsor2": "부산광역시 수영구",
+  "eventplace": "광안리해수욕장 일원",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료",
+  "playtime": "20:00~24:00",
+  "agelimit": ""
+ },
+ "2915307:20261202142653": {
+  "sponsor1": "대전광역시 유성구",
+  "sponsor2": "대전광역시 유성구·유성문화원",
+  "eventplace": "유림공원",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료(일부 유료)",
+  "playtime": "11:00~21:00",
+  "agelimit": ""
  }
 }

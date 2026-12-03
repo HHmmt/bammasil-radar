@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:16:02+09:00",
+ "updated_at": "2026-12-04T06:21:31+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -899,7 +899,7 @@
    "modified": "20261201163837",
    "fp": "157884780f6d",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "updated": true
   },
   {
@@ -1144,7 +1144,7 @@
    "modified": "20261116163511",
    "fp": "67ebe677b8ca",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "updated": false
   },
   {
@@ -1176,7 +1176,7 @@
    "modified": "20261113092055",
    "fp": "33ea65123668",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "updated": false
   },
   {
@@ -2170,11 +2170,11 @@
  ],
  "report": {
   "tourapi": {
-   "events": 64,
-   "detail_calls": 3,
-   "detail_cached": 13,
+   "events": 76,
+   "detail_calls": 5,
+   "detail_cached": 15,
    "candidates": 3,
-   "archived_new": 3
+   "archived_new": 7
   },
   "naver_news": "건너뜀: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음",
   "merge": {
