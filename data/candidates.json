@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T19:55:47+09:00",
+ "updated_at": "2026-12-05T12:21:20+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -899,7 +899,7 @@
    "modified": "20261201163837",
    "fp": "157884780f6d",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "updated": true
   },
   {
@@ -1144,7 +1144,7 @@
    "modified": "20261116163511",
    "fp": "67ebe677b8ca",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "updated": false
   },
   {
@@ -1176,7 +1176,7 @@
    "modified": "20261113092055",
    "fp": "33ea65123668",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "updated": false
   },
   {
@@ -2166,22 +2166,54 @@
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "updated": false
+  },
+  {
+   "id": "tourapi:3434800",
+   "source": "tourapi",
+   "kind": "new",
+   "title": "온천천 빛축제",
+   "url": null,
+   "start": "2026-12-18",
+   "end": "2027-02-10",
+   "region": "부산광역시 동래구",
+   "address": "부산광역시 동래구 온천천로 151 (명륜동) 온천천(동래역 하부~수안초등학교 앞)",
+   "place": "온천천(동래역 하부~수안초등학교 앞)",
+   "tel": "051-550-6642",
+   "sponsors": [
+    "동래구"
+   ],
+   "price_text": "무료",
+   "booking_text": null,
+   "age_text": null,
+   "lat": 35.2059399036,
+   "lng": 129.0790169004,
+   "heritage": false,
+   "priority": false,
+   "matched": [
+    "제목: 빛축제"
+   ],
+   "related": [],
+   "modified": "20261204105459",
+   "fp": "95856c82c4bf",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "updated": false
   }
  ],
  "report": {
   "tourapi": {
-   "events": 76,
-   "detail_calls": 0,
+   "events": 78,
+   "detail_calls": 1,
    "detail_cached": 20,
-   "candidates": 3,
-   "archived_new": 0
+   "candidates": 4,
+   "archived_new": 1
   },
   "naver_news": "건너뜀: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음",
   "merge": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
    "pruned": 0,
-   "inbox": 59
+   "inbox": 60
   }
  }
 }
