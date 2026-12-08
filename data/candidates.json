@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T11:59:55+09:00",
+ "updated_at": "2026-12-08T16:26:02+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -899,17 +899,17 @@
    "modified": "20261201163837",
    "fp": "157884780f6d",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "updated": true
   },
   {
    "id": "tourapi:3315407",
    "source": "tourapi",
-   "kind": "history",
-   "title": "2026 제4차 제물포웨이브마켓",
+   "kind": "new",
+   "title": "2026 제5차 제물포웨이브마켓",
    "url": null,
-   "start": "2026-11-21",
-   "end": "2026-11-22",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
    "region": "인천광역시 제물포구",
    "address": "인천광역시 제물포구 월미로 33 (북성동1가)",
    "place": "상상플랫폼",
@@ -936,11 +936,11 @@
      "reason": "주관기관 일치 · 같은 시군구"
     }
    ],
-   "modified": "20261112113745",
-   "fp": "48f7697d4030",
+   "modified": "20261207175324",
+   "fp": "ac5d7f1d0b77",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "updated": false
+   "last_seen": "2026-12-08",
+   "updated": true
   },
   {
    "id": "tourapi:3524290",
@@ -1144,7 +1144,7 @@
    "modified": "20261116163511",
    "fp": "67ebe677b8ca",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "updated": false
   },
   {
@@ -1176,7 +1176,7 @@
    "modified": "20261113092055",
    "fp": "33ea65123668",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "updated": false
   },
   {
@@ -2196,16 +2196,16 @@
    "modified": "20261204105459",
    "fp": "95856c82c4bf",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "updated": false
   }
  ],
  "report": {
   "tourapi": {
-   "events": 69,
-   "detail_calls": 0,
+   "events": 67,
+   "detail_calls": 1,
    "detail_cached": 18,
-   "candidates": 4,
+   "candidates": 5,
    "archived_new": 0
   },
   "naver_news": "건너뜀: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음",
