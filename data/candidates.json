@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:26:02+09:00",
+ "updated_at": "2026-12-09T15:27:57+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -899,7 +899,7 @@
    "modified": "20261201163837",
    "fp": "157884780f6d",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "updated": true
   },
   {
@@ -939,7 +939,7 @@
    "modified": "20261207175324",
    "fp": "ac5d7f1d0b77",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "updated": true
   },
   {
@@ -1144,7 +1144,7 @@
    "modified": "20261116163511",
    "fp": "67ebe677b8ca",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "updated": false
   },
   {
@@ -1176,7 +1176,7 @@
    "modified": "20261113092055",
    "fp": "33ea65123668",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "updated": false
   },
   {
@@ -2196,15 +2196,15 @@
    "modified": "20261204105459",
    "fp": "95856c82c4bf",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "updated": false
   }
  ],
  "report": {
   "tourapi": {
-   "events": 67,
-   "detail_calls": 1,
-   "detail_cached": 18,
+   "events": 66,
+   "detail_calls": 0,
+   "detail_cached": 19,
    "candidates": 5,
    "archived_new": 0
   },
