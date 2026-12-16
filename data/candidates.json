@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:55:41+09:00",
+ "updated_at": "2026-12-16T18:42:58+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -2025,8 +2025,8 @@
  "report": {
   "tourapi": {
    "events": 62,
-   "detail_calls": 2,
-   "detail_cached": 15,
+   "detail_calls": 0,
+   "detail_cached": 17,
    "candidates": 4,
    "archived_new": 1
   },
@@ -2034,7 +2034,7 @@
   "merge": {
    "added": 0,
    "updated": 0,
-   "pruned": 5,
+   "pruned": 0,
    "inbox": 55
   }
  }
