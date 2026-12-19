@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:03:14+09:00",
+ "updated_at": "2026-12-19T10:01:47+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -2018,17 +2018,17 @@
    "modified": "20261204105459",
    "fp": "95856c82c4bf",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "updated": false
   }
  ],
  "report": {
   "tourapi": {
-   "events": 63,
-   "detail_calls": 0,
-   "detail_cached": 17,
+   "events": 66,
+   "detail_calls": 2,
+   "detail_cached": 15,
    "candidates": 4,
-   "archived_new": 1
+   "archived_new": 2
   },
   "naver_news": "건너뜀: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음",
   "merge": {

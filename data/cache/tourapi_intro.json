@@ -2128,5 +2128,25 @@
   "usetimefestival": "무료",
   "playtime": "20:00~24:00",
   "agelimit": ""
+ },
+ "661446:20261218111850": {
+  "sponsor1": "여수시",
+  "sponsor2": "여수향일암일출제추진위원회",
+  "eventplace": "향일암 일출공원 및 대한불교조계종 향일암 일원",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료",
+  "playtime": "20:00~10:00",
+  "agelimit": ""
+ },
+ "140682:20261217101541": {
+  "sponsor1": "서면개발위원회",
+  "sponsor2": "",
+  "eventplace": "서천 마량진항",
+  "eventhomepage": "",
+  "bookingplace": "",
+  "usetimefestival": "무료",
+  "playtime": "17:00~24:00",
+  "agelimit": ""
  }
 }
