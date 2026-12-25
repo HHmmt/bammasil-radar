@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T11:15:53+09:00",
+ "updated_at": "2026-12-25T11:11:21+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -1992,11 +1992,11 @@
  ],
  "report": {
   "tourapi": {
-   "events": 68,
-   "detail_calls": 0,
+   "events": 70,
+   "detail_calls": 1,
    "detail_cached": 15,
    "candidates": 3,
-   "archived_new": 2
+   "archived_new": 1
   },
   "naver_news": "건너뜀: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 없음",
   "merge": {
