@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:27:58+09:00",
+ "updated_at": "2027-01-02T11:26:04+09:00",
  "items": [
   {
    "id": "tourapi:4127747",
@@ -1992,9 +1992,9 @@
  ],
  "report": {
   "tourapi": {
-   "events": 40,
+   "events": 28,
    "detail_calls": 0,
-   "detail_cached": 9,
+   "detail_cached": 4,
    "candidates": 2,
    "archived_new": 0
   },
